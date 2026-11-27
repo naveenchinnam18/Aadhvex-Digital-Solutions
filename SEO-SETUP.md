@@ -1,30 +1,81 @@
-# SEO launch checklist — Aadhvex Digital Solutions (React version)
 
-## Included
-- Page-specific browser titles and meta descriptions (set per page in `src/pages/*`).
-- Search-engine indexing directives, Open Graph metadata and Organization structured data (`index.html`).
-- `public/robots.txt` and `public/sitemap.xml` (clean URLs: `/services`, `/offline-systems`, `/digital-marketing`,
-  `/about`, `/contact`).
-- Old `.html` addresses redirect to the new clean URLs on Netlify (`public/_redirects`).
+# SEO Setup – Aadhvex Digital Solutions
 
-## Required before publishing
-1. Connect the final custom domain to your hosting provider (HTTPS).
-2. Replace every `YOUR-DOMAIN-HERE` in `public/sitemap.xml` and `public/robots.txt` with the exact HTTPS domain.
-3. Submit `https://YOUR-DOMAIN/sitemap.xml` in Google Search Console and verify the domain.
-4. Confirm `aadhvexdigitalsolutions@gmail.com` is active (used in `src/data/site.js` and `index.html`).
-5. Confirm both phone numbers: +91 78932 53699 and +91 78158 21117.
-6. Add genuine address, social profiles and project photos only when available. Do not publish invented reviews,
-   client logos, case studies or performance claims.
+## Primary Website
+https://aadhvex-digital-solutions.onrender.com/
 
-## Note about React and SEO
-This is a client-rendered React app. Google can read it, but a plain HTML site is slightly simpler for crawlers.
-If search visibility becomes a priority, the same components can be moved to a pre-rendering setup (for example
-Next.js or vite-plugin-ssr) without changing the design.
+## SEO Configuration
 
-## Recommended ongoing work
-- Add original screenshots (compressed WebP) with accurate alt text.
-- Keep Google Business Profile details consistent with the website.
-- Publish helpful FAQs based on real customer questions.
-- Track Search Console impressions, clicks and indexing monthly.
+- Primary domain: Render
+- Sitemap: /sitemap.xml
+- Robots: /robots.txt
+- Canonical URLs: Render domain
+- Search engine indexing: Enabled for public pages
+- Page-specific titles and descriptions: Enabled
 
-SEO does not guarantee a particular ranking or immediate indexing.
+## Sitemap
+
+All public website pages are listed in:
+
+public/sitemap.xml
+
+The sitemap must contain only URLs using:
+
+https://aadhvex-digital-solutions.onrender.com/
+
+## Robots.txt
+
+Location:
+
+public/robots.txt
+
+Contents:
+
+User-agent: *
+Allow: /
+
+Sitemap: https://aadhvex-digital-solutions.onrender.com/sitemap.xml
+
+## Canonical URLs
+
+Every public page must have its own canonical URL.
+
+Examples:
+
+- https://aadhvex-digital-solutions.onrender.com/
+- https://aadhvex-digital-solutions.onrender.com/services
+- https://aadhvex-digital-solutions.onrender.com/offline-systems
+- https://aadhvex-digital-solutions.onrender.com/digital-marketing
+- https://aadhvex-digital-solutions.onrender.com/about
+- https://aadhvex-digital-solutions.onrender.com/contact
+- https://aadhvex-digital-solutions.onrender.com/privacy
+- https://aadhvex-digital-solutions.onrender.com/terms
+
+## Indexing Rules
+
+Public pages should use:
+
+index, follow
+
+The NotFound page should use:
+
+noindex, follow
+
+Do not apply noindex to public website pages.
+
+## Deployment
+
+After updating SEO files:
+
+1. Commit changes to GitHub.
+2. Push to the main branch.
+3. Wait for Render deployment.
+4. Verify sitemap.xml and robots.txt.
+5. Test each page using Google Search Console.
+6. Request indexing after the Live Test allows indexing.
+
+## Important
+
+SEO changes do not guarantee immediate indexing or rankings.
+
+Google decides when to crawl and index pages.
