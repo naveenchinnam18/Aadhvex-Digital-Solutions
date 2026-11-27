@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aadhvex-digital-solutions.pages.dev/sitemap.xml
+Sitemap: https://aadhvex-digital-solutions.onrender.com/sitemap.xml
